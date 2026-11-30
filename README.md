@@ -1,3 +1,5 @@
+[![Daud Khan](./grey-background.jpg)](https://daudk.me)
+
 ## Hey, I'm Daud
 
 Second-year Computer Science student at the University of Manchester.

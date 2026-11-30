@@ -1,4 +1,4 @@
-[![Daud Khan](./banner.png)](https://daudk.me)
+[![Daud Khan](./grey-background.png)](https://daudk.me)
 
 ## Hey, I'm Daud
 

@@ -1,4 +1,5 @@
-[![Daud Khan](./grey-background.jpg)](https://daudk.me)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:30363D&height=220&section=header&text=Daud%20Khan&fontSize=65&fontColor=FFFFFF&animation=fadeIn)
+
 
 ## Hey, I'm Daud
 

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="260"
+     viewBox="0 0 1200 260">
+
+  <defs>
+
+    <!-- Black background with subtle blue illumination -->
+    <radialGradient id="background" cx="65%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#101b29"/>
+      <stop offset="65%" stop-color="#030508"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+
+    <!-- Translucent glass ribbon -->
+    <linearGradient id="silk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9e7ff"
+            stop-opacity="0.9"/>
+      <stop offset="20%" stop-color="#649ac8"
+            stop-opacity="0.45"/>
+      <stop offset="48%" stop-color="#17334f"
+            stop-opacity="0.08"/>
+      <stop offset="75%" stop-color="#77b5e9"
+            stop-opacity="0.35"/>
+      <stop offset="95%" stop-color="#d6efff"
+            stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff"
+            stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Soft luminous edges -->
+    <filter id="glow" x="-20%" y="-50%"
+            width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <clipPath id="bounds">
+      <rect width="1200" height="260" rx="16"/>
+    </clipPath>
+
+    <style>
+      text {
+        font-family: "Michroma","Futura", "Century Gothic",
+                     Arial, sans-serif;
+      }
+    </style>
+
+    <!-- Animated ribbon geometry -->
+    <path id="ribbon"
+          d="M-100 190
+             C150 75 400 250 650 155
+             S1000 65 1300 145
+             L1300 185
+             C1000 95 850 150 650 185
+             S150 255 -100 215 Z">
+
+      <animate attributeName="d"
+        dur="14s"
+        repeatCount="indefinite"
+        calcMode="spline"
+        keyTimes="0;0.5;1"
+        keySplines="0.42 0 0.58 1;0.42 0 0.58 1"
+        values="
+          M-100 190
+          C150 75 400 250 650 155
+          S1000 65 1300 145
+          L1300 185
+          C1000 95 850 150 650 185
+          S150 255 -100 215 Z;
+
+          M-100 150
+          C150 240 400 95 650 180
+          S1000 220 1300 120
+          L1300 155
+          C1000 250 850 210 650 210
+          S150 270 -100 185 Z;
+
+          M-100 190
+          C150 75 400 250 650 155
+          S1000 65 1300 145
+          L1300 185
+          C1000 95 850 150 650 185
+          S150 255 -100 215 Z"/>
+    </path>
+
+  </defs>
+
+  <g clip-path="url(#bounds)">
+
+    <!-- Background -->
+    <rect width="1200" height="260"
+          fill="url(#background)"/>
+
+    <!-- Ambient ribbon glow -->
+    <use href="#ribbon"
+         fill="#80baff"
+         opacity="0.25"
+         filter="url(#glow)"/>
+
+    <!-- Rear translucent ribbon -->
+    <g opacity="0.35">
+      <use href="#ribbon" fill="url(#silk)"/>
+
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0 -12;0 8;0 -12"
+        dur="11s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <!-- Main luminous ribbon -->
+    <use href="#ribbon" fill="url(#silk)"/>
+
+    <!-- Secondary flowing ribbon -->
+    <g opacity="0.55">
+      <use href="#ribbon"
+           fill="url(#silk)"
+           transform="translate(1200 0) scale(-1 1)"/>
+
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0 8;0 -10;0 8"
+        dur="17s"
+        repeatCount="indefinite"/>
+    </g>
+
+    <!-- Name -->
+    <text x="60" y="92"
+          font-size="64"
+          font-weight="700"
+          letter-spacing="-2"
+          fill="#ffffff">Daud Khan</text>
+  </g>
+
+</svg>

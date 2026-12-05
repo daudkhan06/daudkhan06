@@ -1,3 +1,4 @@
+[![Banner](./assets/banner.svg)](https://daudk.me)
 
 ## Hey, I'm Daud
 

@@ -127,8 +127,8 @@
 
     <!-- Name -->
     <text x="60" y="92"
-          font-size="64"
-          font-weight="700"
+          font-size="40"
+          font-weight="300"
           letter-spacing="-2"
           fill="#ffffff">Daud | daudk.me</text>
   </g>

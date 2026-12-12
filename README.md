@@ -2,7 +2,7 @@
 
 ## Hey, I'm Daud
 
-Second-year Computer Science student at the University of Manchester.
+Second-year Computer Science student. Currently exploring software engineering and cloud infrastructure, with a growing interest in image processing, rendering and computer vision.
 
 ### Connect
 
